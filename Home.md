@@ -1,6 +1,5 @@
-Welcome to the GPS-Python wiki!
+# Welcome to the GPS-Python wiki!
 
-INITIAL COMMIT:
 ## You can find 4 functions:
 * signal_handler(_signal, _frame)
 * readGPS(_connection)
